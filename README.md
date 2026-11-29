@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="[YOUR_POWER_BI_PUBLISH_TO_WEB_LINK]"><b>🔗 View Live Dashboard</b></a> •
+  <a href="https://app.powerbi.com/links/96PIGG67ZJ?ctid=f98fcc71-e6ee-4e94-8ec2-8a6fe3272fb6&pbi_source=linkShare"><b>🔗 View Live Dashboard</b></a> •
   <a href="#-dashboard-preview">Screenshots</a> •
 </p>
 
