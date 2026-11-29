@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://app.powerbi.com/links/96PIGG67ZJ?ctid=f98fcc71-e6ee-4e94-8ec2-8a6fe3272fb6&pbi_source=linkShare"><b>🔗 View Live Dashboard</b></a> •
-  <a href="#-dashboard-preview">Screenshots</a> •
+  <a href="[#-dashboard-preview](https://github.com/HarshGarg5010/DVM--Cars-Dashboard/tree/71809e2b35dcc2b6831376c25a46f17a54779ea0/Screenshots)">Screenshots</a> •
 </p>
 
 ---
@@ -33,16 +33,6 @@
 | Visualization Tool | Power BI |
 | Data Processing | Power Query |
 | Calculations | DAX |
-
-## 🖼️ Dashboard Preview
-
-| Executive Sales Overview | Brand & Model Performance |
-|---|---|
-| ![Overview](images/page1-overview.png) | ![Brand](images/page2-brand-model.png) |
-
-| Regional Sales Analysis | Yearly Sales Analysis |
-|---|---|
-| ![Regional](images/page3-regional.png) | ![Yearly](images/page4-yearly.png) |
 
 ## 🎯 Project Objectives
 
@@ -119,7 +109,7 @@ DVM-CAR/
 
 ## 🚀 How to Explore the Project
 
-1. **Quick view:** open the [live dashboard]([YOUR_POWER_BI_PUBLISH_TO_WEB_LINK]).
+1. **Quick view:** open the [live dashboard]([[YOUR_POWER_BI_PUBLISH_TO_WEB_LINK]](https://app.powerbi.com/links/96PIGG67ZJ?ctid=f98fcc71-e6ee-4e94-8ec2-8a6fe3272fb6&pbi_source=linkShare)).
 2. **Full access:**
    - Clone or download this repository
    - Open the `.pbix` file in **Power BI Desktop**
